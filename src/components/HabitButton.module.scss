@@ -1,0 +1,23 @@
+.button {
+    background: #E5E1F7;
+    color: #51458C;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    min-height: 44px;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background: #7263B5;
+        color: #FFFFFF;
+        transform: translateY(-2px);
+    }
+
+    &:active {
+        transform: scale(0.97);
+    }
+}

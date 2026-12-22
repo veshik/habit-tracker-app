@@ -1,0 +1,210 @@
+.statsPage {
+    --primary: #7263B5;
+    --text: #353653;
+    --secondary: #535C79;
+    --white: #FFFFFF;
+
+    min-height: 100vh;
+    padding: 2rem;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #DCEBFA, #E6DDFB);
+    text-align: center;
+    color: var(--text);
+}
+
+.title {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 1.8rem 0 1rem;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: var(--secondary);
+    margin-bottom: 2rem;
+}
+
+.statsContainer {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto 2rem;
+}
+
+.statCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 280px;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(114, 99, 181, 0.13);
+
+    h3 {
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 1.15rem;
+        margin: 0.8rem 0;
+    }
+
+    p {
+        color: var(--secondary);
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+}
+
+.progressCard {
+    background: #FFFFFF;
+}
+
+.completedCard {
+    background: #F7F1FF;
+}
+
+.bestCard {
+    background: #FFF4F8;
+}
+
+.streakCard {
+    background: #EDF4FF;
+}
+
+.statIcon {
+    font-size: 2.3rem;
+}
+
+.progressCircle {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+    height: 160px;
+    margin: 1rem auto;
+}
+
+.progressFill {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+}
+
+.progressText {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 130px;
+    height: 130px;
+    background: white;
+    border-radius: 50%;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.bigNumber {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin: 1rem 0;
+}
+
+.bestHabitName {
+    font-size: 1.1rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.bestProgress {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #B76B90;
+    margin-top: 1rem;
+}
+
+.ctaSection,
+.emptyState {
+    max-width: 700px;
+    margin: 2rem auto 0;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 18px;
+
+    h2,
+    h3 {
+        margin-top: 0;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    p {
+        color: var(--secondary);
+        line-height: 1.5;
+    }
+}
+
+.ctaButton {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    padding: 0.9rem 1.8rem;
+    border-radius: 12px;
+    margin-top: 1rem;
+    transition: background 0.3s, transform 0.3s,
+        box-shadow 0.3s;
+
+    &:hover {
+        background: #51458C;
+        transform: translateY(-4px);
+        box-shadow: 0 6px 15px rgba(114, 99, 181, 0.3);
+    }
+
+    &:active {
+        transform: scale(0.97);
+    }
+}
+
+.emptyIcon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 1100px) {
+    .statsContainer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 800px;
+    }
+}
+
+@media (max-width: 600px) {
+    .statsPage {
+        padding: 1rem;
+    }
+
+    .title {
+        font-size: 1.8rem;
+    }
+
+    .description {
+        font-size: 1rem;
+    }
+
+    .statsContainer {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .statCard {
+        min-height: 220px;
+    }
+
+    .ctaSection,
+    .emptyState {
+        padding: 1.2rem;
+    }
+}

@@ -1,0 +1,24 @@
+.header {
+    --header-background: linear-gradient(135deg, #627CB5, #7263B5);
+    --header-color: #FFFFFF;
+    --header-padding: 1.2rem;
+    --header-font-size: 1.8rem;
+    --header-radius: 12px;
+    --header-shadow: 0 4px 12px rgba(114, 99, 181, 0.2);
+
+    background: var(--header-background);
+    color: var(--header-color);
+    padding: var(--header-padding);
+    text-align: center;
+    font-size: var(--header-font-size);
+    font-weight: bold;
+    border-radius: var(--header-radius);
+    box-shadow: var(--header-shadow);
+}
+
+@media (max-width: 480px) {
+    .header {
+        --header-font-size: 1.4rem;
+        --header-padding: 1rem;
+    }
+}

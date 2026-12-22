@@ -1,0 +1,72 @@
+.form {
+    --input-background: #FFFFFF;
+    --input-border: #D1C9ED;
+    --input-text: #353653;
+    --button-color: #7263B5;
+    --button-hover: #594A98;
+    --button-text: #FFFFFF;
+    --radius: 12px;
+    --spacing: 1rem;
+    --font-size: 1rem;
+
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing);
+    max-width: 700px;
+    margin: 0 auto 2rem;
+}
+
+.input {
+    flex: 1;
+    min-width: 0;
+    background: var(--input-background);
+    border: 2px solid var(--input-border);
+    color: var(--input-text);
+    border-radius: var(--radius);
+    padding: var(--spacing);
+    font-size: var(--font-size);
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+
+    &:focus {
+        border-color: var(--button-color);
+    }
+}
+
+.button {
+    background: var(--button-color);
+    color: var(--button-text);
+    border: none;
+    border-radius: var(--radius);
+    padding: var(--spacing) 2rem;
+    font-size: var(--font-size);
+    font-family: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background: var(--button-hover);
+        transform: translateY(-2px);
+    }
+
+    &:active {
+        transform: scale(0.98);
+    }
+}
+
+@media (max-width: 480px) {
+    .form {
+        flex-direction: column;
+        --spacing: 0.8rem;
+        --font-size: 0.9rem;
+    }
+
+    .input,
+    .button {
+        width: 100%;
+        min-height: 44px;
+    }
+}

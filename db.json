@@ -1,0 +1,25 @@
+{
+  "habits": [
+    {
+      "id": "1",
+      "name": "Учить немецкий (15 мин/день)",
+      "progress": 50
+    },
+    {
+      "id": "2",
+      "name": "Рисовать (20 мин/день)",
+      "progress": 20
+    },
+    {
+      "id": "3",
+      "name": "Читать (10 страниц/день)",
+      "progress": 100
+    },
+    {
+      "name": "Учить английский (30 мин/день)",
+      "progress": 30,
+      "id": "k9htksj0yPY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

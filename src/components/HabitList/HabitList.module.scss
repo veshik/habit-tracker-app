@@ -1,0 +1,264 @@
+.habitContainer {
+    --card-background: #FFFFFF;
+    --card-hover: #F7F5FF;
+    --card-border: #E1DFF0;
+    --text-color: #353653;
+    --accent-color: #7263B5;
+    --card-radius: 16px;
+    --card-padding: 1.5rem;
+    --card-gap: 1.5rem;
+    --name-size: 1.2rem;
+    --progress-size: 1rem;
+    --card-shadow: 0 4px 12px rgba(114, 99, 181, 0.12);
+    --hover-shadow: 0 8px 20px rgba(114, 99, 181, 0.2);
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--card-gap);
+    max-width: 1000px;
+    margin: 0 auto 2rem;
+}
+
+.habitCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--card-background);
+    padding: var(--card-padding);
+    border: 1px solid var(--card-border);
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        background: var(--card-hover);
+        box-shadow: var(--hover-shadow);
+    }
+}
+
+.habitName {
+    color: var(--text-color);
+    font-size: var(--name-size);
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    overflow-wrap: anywhere;
+}
+
+.habitProgress {
+    color: var(--accent-color);
+    font-size: var(--progress-size);
+    margin-bottom: 1.2rem;
+}
+
+.habitButton {
+    margin-top: auto;
+}
+
+@media (max-width: 1024px) {
+    .habitContainer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .habitContainer {
+        grid-template-columns: 1fr;
+        --card-padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .habitContainer {
+        --name-size: 1rem;
+        --progress-size: 0.9rem;
+        --card-gap: 1rem;
+    }
+}
+.buttonGroup {
+    --delete-bg: #F7DEE8;
+    --delete-color: #A04465;
+    --delete-hover: #A04465;
+    --mark-bg: #E5E1F7;
+    --mark-color: #51458C;
+    --mark-hover: #7263B5;
+    --hover-text: #FFFFFF;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+    margin-top: auto;
+}
+
+.buttonGroup button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.buttonGroup .deleteButton {
+    background: var(--delete-bg);
+    color: var(--delete-color);
+    font-size: 0.85rem;
+    padding: 10px 12px;
+    margin: 0;
+    border-radius: 10px;
+}
+
+.buttonGroup .deleteButton:hover {
+    background: var(--delete-hover);
+    color: var(--hover-text);
+}
+
+.buttonGroup .habitButton {
+    flex: 1 1 160px;
+    background: var(--mark-bg);
+    color: var(--mark-color);
+    font-size: 0.95rem;
+    padding: 12px 16px;
+    margin: 0;
+    border-radius: 10px;
+}
+
+.buttonGroup .habitButton:hover {
+    background: var(--mark-hover);
+    color: var(--hover-text);
+}
+
+.buttonGroup svg {
+    flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+    .buttonGroup {
+        gap: 8px;
+    }
+
+    .buttonGroup .habitButton {
+        font-size: 0.85rem;
+    }
+}
+.habitContainer {
+    --edit-primary: #7263B5;
+    --edit-light: #E5E1F7;
+    --edit-border: #D1C9ED;
+    --edit-text: #353653;
+    --edit-white: #FFFFFF;
+    --edit-hover: #51458C;
+}
+
+.nameRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+}
+
+.nameRow .habitName {
+    cursor: text;
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+.editIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 10px;
+    background: var(--edit-light);
+    color: var(--edit-primary);
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.editIcon:hover {
+    background: var(--edit-primary);
+    color: var(--edit-white);
+}
+
+.editContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.editInput {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 2px solid var(--edit-border);
+    border-radius: 10px;
+    background: var(--edit-white);
+    color: var(--edit-text);
+    font-size: 1rem;
+    outline: none;
+}
+
+.editInput:focus {
+    border-color: var(--edit-primary);
+}
+
+.editActions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.saveButton,
+.cancelButton {
+    padding: 10px 14px;
+    min-height: 44px;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.saveButton {
+    background: var(--edit-primary);
+    color: var(--edit-white);
+}
+
+.saveButton:hover {
+    background: var(--edit-hover);
+}
+
+.saveButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.cancelButton {
+    background: var(--edit-light);
+    color: var(--edit-hover);
+}
+
+.cancelButton:hover {
+    background: var(--edit-primary);
+    color: var(--edit-white);
+}
+
+.habitCard {
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (max-width: 480px) {
+    .editInput {
+        font-size: 0.9rem;
+    }
+}
