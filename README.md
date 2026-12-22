@@ -36,10 +36,21 @@ npm start
 habit-tracker/
 ├── src/              # Frontend React приложение
 ├── public/           # Статические файлы
+├── screenshots/      # Скриншоты приложения
 ├── db.json           # База данных привычек
 ├── package.json      # Зависимости проекта
 └── package-lock.json
 ```
+
+## 📷 Скриншоты приложения
+
+### Страница привычек
+
+![Страница привычек](screenshots/habits.png)
+
+### Страница статистики
+
+![Страница статистики](screenshots/stats.png)
 
 ## 👩‍💻 Автор
 
